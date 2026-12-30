@@ -17,7 +17,7 @@ import {
   Mail,
   MessageCircle,
 } from "lucide-react";
-import "./Viewmore.css";
+import "./viewmore.css";
 
 const API_BASE = API_BASE_URL;
 
