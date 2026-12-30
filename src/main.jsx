@@ -1,7 +1,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Properties from "./Admin/pages/Properties.jsx";
+import Properties from "./Admin/pages/properties.jsx";
 import AgentDashboard from "./Agentfile.jsx";
 import AgentProfile from "./AgentProfile.jsx";
 import PropertyDetails from "./Viewmore.jsx";
@@ -11,7 +11,7 @@ import Agents from "./Agents.jsx";
 import AdminLogin from "./Admin/AdminLogin.jsx";
 import AdminRegister from "./Admin/AdminRegister.jsx";
 import AdminDashboard from "./Admin/AdminDashboard.jsx";
-import Users from "./Admin/pages/Users.jsx";
+import Users from "./Admin/pages/users.jsx";
 import "./index.css";
 import "./signinstyles.css";
 import "./viewmore.css";
