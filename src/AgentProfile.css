@@ -1,0 +1,637 @@
+
+.agent-profile-page {
+  min-height: 100vh;
+  background: #f7f8f5;
+  color: #202923;
+  font-family: "DM Sans", sans-serif;
+}
+
+.agent-profile-nav {
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #e6eae4;
+}
+
+.profile-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #236b4c;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.profile-back-link:hover {
+  color: #163f30;
+}
+
+.profile-brand {
+  color: #163f30;
+  font-size: 23px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.profile-brand span {
+  color: #236b4c;
+}
+
+.agent-profile-container {
+  width: min(1160px, 90%);
+  margin: 42px auto 70px;
+}
+
+/* AGENT PROFILE CARD */
+
+.agent-profile-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 38px;
+  background: #fff;
+  border: 1px solid #e6eae4;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(22, 63, 48, 0.04);
+}
+
+.agent-profile-avatar {
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eaf2ec;
+  color: #236b4c;
+}
+
+.agent-profile-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.agent-profile-topline {
+  display: flex;
+  align-items: center;
+  margin-bottom: 9px;
+}
+
+.agent-profile-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #236b4c;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.agent-profile-info h1 {
+  margin: 0 0 8px;
+  color: #163f30;
+  font-size: clamp(27px, 4vw, 36px);
+  line-height: 1.2;
+}
+
+.agent-profile-role {
+  margin: 0;
+  color: #778078;
+  font-size: 14px;
+}
+
+/* CONTACT DETAILS */
+
+.agent-profile-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: 22px;
+}
+
+.agent-profile-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #46534a;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease;
+}
+
+.agent-profile-contact a svg {
+  flex-shrink: 0;
+  color: #236b4c;
+}
+
+.agent-profile-contact a:hover {
+  color: #236b4c;
+}
+
+/* WHATSAPP BUTTON */
+
+.agent-profile-actions {
+  margin-top: 24px;
+}
+
+.agent-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: 9px;
+  background: #236b4c;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.agent-whatsapp-btn:hover {
+  background: #163f30;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.agent-whatsapp-btn svg {
+  flex-shrink: 0;
+}
+
+/* SERVICE COVERAGE */
+
+.agent-public-coverage {
+  background: #fff;
+  border: 1px solid #e6eae4;
+  border-radius: 16px;
+  padding: 26px;
+  margin-top: 30px;
+}
+
+.agent-public-coverage-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.agent-public-coverage-heading h2 {
+  color: #163f30;
+  font-size: 24px;
+  margin: 7px 0;
+}
+
+.agent-public-coverage-heading p {
+  color: #778078;
+  font-size: 14px;
+  margin: 0;
+}
+
+.agent-coverage-count {
+  background: #edf5ef;
+  color: #236b4c;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.agent-public-coverage-list {
+  display: grid;
+  gap: 16px;
+}
+
+.agent-public-state {
+  background: #f7f8f5;
+  border: 1px solid #e6eae4;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.agent-public-state h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #163f30;
+  font-size: 17px;
+  margin: 0 0 18px;
+}
+
+.agent-public-lga {
+  margin-top: 14px;
+}
+
+.agent-public-lga strong {
+  display: block;
+  color: #303b34;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.agent-public-community-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.agent-public-community-tags span {
+  background: #fff;
+  border: 1px solid #dce8de;
+  color: #236b4c;
+  border-radius: 20px;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.agent-public-coverage-empty {
+  background: #f7f8f5;
+  border-radius: 10px;
+  padding: 24px;
+  text-align: center;
+  color: #778078;
+}
+
+.agent-public-coverage-empty p {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+
+/* PROPERTY PORTFOLIO */
+
+.agent-properties-section {
+  margin-top: 52px;
+}
+
+.agent-properties-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.agent-properties-heading h2 {
+  margin: 8px 0;
+  color: #163f30;
+  font-size: 27px;
+}
+
+.agent-properties-heading p {
+  margin: 0;
+  color: #778078;
+  font-size: 14px;
+}
+
+.agent-property-count {
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: #eaf2ec;
+  color: #236b4c;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.agent-properties-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.agent-property-card {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e6eae4;
+  border-radius: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.agent-property-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(22, 63, 48, 0.09);
+}
+
+.agent-property-image {
+  height: 220px;
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.agent-property-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.agent-property-card:hover .agent-property-image img {
+  transform: scale(1.04);
+}
+
+.agent-property-status {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #fff;
+  color: #236b4c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.agent-property-content {
+  padding: 19px;
+}
+
+.agent-property-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #778078;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.agent-property-content h3 {
+  margin: 12px 0 17px;
+  color: #163f30;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.agent-property-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #e6eae4;
+}
+
+.agent-property-specs span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #778078;
+  font-size: 12px;
+}
+
+.agent-property-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 17px;
+}
+
+.agent-property-bottom strong {
+  color: #163f30;
+  font-size: 17px;
+}
+
+.agent-property-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #236b4c;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.agent-property-bottom a:hover {
+  color: #163f30;
+}
+
+/* EMPTY STATES */
+
+.agent-profile-empty,
+.agent-profile-message {
+  padding: 55px 20px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e6eae4;
+  border-radius: 16px;
+}
+
+.agent-profile-empty svg {
+  color: #236b4c;
+}
+
+.agent-profile-empty h3,
+.agent-profile-message h2 {
+  color: #163f30;
+}
+
+.agent-profile-empty p,
+.agent-profile-message p {
+  color: #778078;
+  font-size: 14px;
+}
+
+.agent-profile-message {
+  width: min(600px, 90%);
+  margin: 100px auto;
+}
+
+.agent-profile-message .profile-back-link {
+  margin-top: 18px;
+}
+
+/* LOADING */
+
+.profile-loader {
+  width: 34px;
+  height: 34px;
+  margin: 0 auto 15px;
+  border: 3px solid #e6eae4;
+  border-top-color: #236b4c;
+  border-radius: 50%;
+  animation: profile-spin 0.8s linear infinite;
+}
+
+@keyframes profile-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* FOOTER */
+
+.agent-profile-footer {
+  padding: 25px;
+  text-align: center;
+  border-top: 1px solid #e6eae4;
+  color: #778078;
+  font-size: 12px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .agent-properties-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .agent-profile-card {
+    padding: 30px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .agent-profile-nav {
+    min-height: 65px;
+    padding: 0 5%;
+  }
+
+  .profile-brand {
+    font-size: 20px;
+  }
+
+  .profile-back-link {
+    font-size: 12px;
+  }
+
+  .agent-profile-container {
+    width: 92%;
+    margin-top: 22px;
+    margin-bottom: 45px;
+  }
+
+  .agent-profile-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 20px;
+    gap: 18px;
+  }
+
+  .agent-profile-avatar {
+    width: 82px;
+    height: 82px;
+  }
+
+  .agent-profile-info {
+    width: 100%;
+  }
+
+  .agent-profile-info h1 {
+    font-size: 27px;
+  }
+
+  .agent-profile-contact {
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .agent-profile-actions {
+    width: 100%;
+  }
+
+  .agent-whatsapp-btn {
+    width: 100%;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .agent-public-coverage {
+    padding: 18px;
+    margin-top: 22px;
+  }
+
+  .agent-public-coverage-heading {
+    flex-direction: column;
+  }
+
+  .agent-public-coverage-heading h2 {
+    font-size: 21px;
+  }
+
+  .agent-public-state {
+    padding: 14px;
+  }
+
+  .agent-properties-section {
+    margin-top: 38px;
+  }
+
+  .agent-properties-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .agent-properties-heading h2 {
+    font-size: 23px;
+  }
+
+  .agent-properties-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .agent-property-image {
+    height: 215px;
+  }
+
+  .agent-property-bottom strong {
+    font-size: 15px;
+  }
+}
+
+/* Agent profile picture */
+.agent-profile-avatar {
+  width: 120px;
+  height: 120px;
+  min-width: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #eaf0eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #236b4c;
+}
+
+.agent-profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Agent professional bio */
+.agent-profile-bio {
+  margin: 14px 0;
+  max-width: 680px;
+  color: #59665d;
+  font-size: 15px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .agent-profile-avatar {
+    width: 90px;
+    height: 90px;
+    min-width: 90px;
+  }
+
+  .agent-profile-bio {
+    font-size: 14px;
+  }
+}

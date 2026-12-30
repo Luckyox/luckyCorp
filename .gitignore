@@ -1,0 +1,48 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build files
+node_modules/
+dist/
+dist-ssr/
+
+# Nested accidental repositories
+/LuckyCorp/
+/Software/
+
+# Private configuration
+config/
+
+# Exclude Font Awesome files from Git
+/public/fontawesome-free-5.15.4-web/
+
+# Allow frontend API configuration
+!/src/config/
+!/src/config/**

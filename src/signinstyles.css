@@ -1,0 +1,405 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #29213f;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 48px 24px 60px;
+}
+
+.login {
+  width: min(100%, 480px);
+}
+
+.brand {
+  display: inline-block;
+  margin: 0 0 32px;
+  color: #7944f5;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 32px;
+  line-height: 1.48;
+  letter-spacing: -0.65px;
+  font-weight: 650;
+}
+
+/* FORM STYLING */
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+input,
+select {
+  width: 100%;
+  height: 60px;
+  border: 1px solid #817a94;
+  border-radius: 4px;
+  padding: 0 14px;
+  color: #29213f;
+  background-color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+
+/* INPUT PLACEHOLDERS */
+
+input::placeholder {
+  color: #77718d;
+  opacity: 1;
+}
+
+/* INPUT AND DROPDOWN FOCUS */
+
+input:focus,
+select:focus {
+  border-color: #7944f5;
+  box-shadow: 0 0 0 2px rgba(121, 68, 245, 0.15);
+}
+
+/* SPACING BETWEEN FORM FIELDS */
+
+form > input,
+form > select {
+  margin-bottom: 18px;
+}
+
+/* DROPDOWN STYLING */
+
+select {
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2379718d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  padding-right: 42px;
+}
+
+select option {
+  color: #29213f;
+  background: #fff;
+}
+
+/* PERSONAL INFORMATION INTRODUCTION */
+
+.login > p:not(.legal-text):not(.terms) {
+  color: #77718d;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: -12px 0 22px;
+}
+
+/* NEXT BUTTON */
+
+.next-button {
+  margin-top: 18px;
+  height: 60px;
+  border: 0;
+  border-radius: 4px;
+  background: #7944f5;
+  color: white;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.next-button:hover {
+  background: #6935df;
+}
+
+.next-button:disabled {
+  background: #b9a2f5;
+  cursor: not-allowed;
+}
+
+/* GOOGLE BUTTON */
+
+.google-button {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 2px solid #302448;
+  border-radius: 4px;
+  background: #fff;
+  color: #29213f;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.google-button:hover {
+  background: #faf9fc;
+}
+
+.google-g {
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  background: conic-gradient(
+    from -45deg,
+    #4285f4 0deg 90deg,
+    #34a853 90deg 180deg,
+    #fbbc05 180deg 250deg,
+    #ea4335 250deg 310deg,
+    #4285f4 310deg
+  );
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+/* DIVIDER */
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 20px 0;
+  color: #655b7c;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  height: 1px;
+  background: #d5d1dc;
+  flex: 1;
+}
+
+/* TERMS */
+
+.terms {
+  margin: 20px 0 0;
+  color: #6d6485;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.terms a {
+  color: #29213f;
+  font-weight: 600;
+  text-decoration-color: #7944f5;
+  text-underline-offset: 3px;
+}
+
+/* PASSWORD LABEL */
+
+.password-label {
+  margin-top: 18px;
+}
+
+/* BACK LINKS */
+
+.back-link {
+  align-self: flex-start;
+  margin-top: 10px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #7944f5;
+  font: inherit;
+  font-size: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.back-link:disabled {
+  color: #999;
+  cursor: not-allowed;
+}
+
+/* EMAIL VERIFICATION SCREEN */
+
+.email-section {
+  margin: 20px 0 22px;
+  font-size: 16px;
+}
+
+.email-section p {
+  margin: 0 0 4px;
+  color: #77738a;
+  line-height: 1.5;
+}
+
+.email-display {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.email-display button {
+  border: none;
+  background: transparent;
+  color: #7942ed;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* VERIFICATION INPUT */
+
+.verification-input {
+  width: 100%;
+  height: 53px;
+  padding: 12px;
+  border: 1px solid #898397;
+  border-radius: 5px;
+  outline: none;
+  font-size: 20px;
+  letter-spacing: 5px;
+}
+
+.verification-input:focus {
+  border-color: #7942ed;
+  box-shadow: 0 0 0 2px rgba(121, 66, 237, 0.12);
+}
+
+/* RESEND CODE */
+
+.resend-link {
+  display: block;
+  margin-top: 15px;
+  padding: 0;
+  background: none;
+  border: none;
+  color: #211c36;
+  font-size: 16px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* MARKETING CHECKBOX */
+
+.marketing-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.55;
+  cursor: pointer;
+}
+
+.marketing-option input {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  accent-color: #7942ed;
+  margin-top: 4px;
+}
+
+/* LEGAL TEXT */
+
+.legal-text {
+  margin-top: 20px;
+  color: #77738a;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.legal-text a {
+  color: #211c36;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+/* MESSAGES */
+
+.signin-message {
+  color: #7942ed;
+  font-size: 13px;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 560px) {
+  .page {
+    padding: 32px 22px 40px;
+  }
+
+  .brand {
+    margin-bottom: 28px;
+    font-size: 28px;
+  }
+
+  h1 {
+    font-size: 28px;
+    line-height: 1.4;
+  }
+
+  input,
+  select,
+  .next-button,
+  .google-button {
+    height: 56px;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+
+  .marketing-option input {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+.google-button-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}

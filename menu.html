@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="../fontawesome-free-5.15.4-web/css/all.min.css" />
+    <title>Welcome to LuckyCorp</title>
+    <style>
+        body{
+                margin: 0;
+                padding: 0;
+        }
+        .navbar{
+                display: grid;
+                grid-template-columns: repeat(5,1fr);
+                gap: 20px;
+                background: red;
+                padding-left:7% ;
+        }
+        .menu-container{
+                display: flex;
+                flex-direction: column;
+        }
+        .img{
+                height: 30px;
+                width: 30px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="menu-container">
+            <i class="fas fa-bars img"></i>
+            <span>Menu</span>
+        </div>
+        <div class="menu-container">
+            <img src="public\luckyCorp_logo.jfif" alt="luckyCorp_logo" class="img">
+            <span>LuckyCorp</span>
+        </div>
+         <div class="menu-container">
+            <img src="public\Modern House Painter Icon.png" alt="luckyCorp_logo" class="img">
+            <span>Paint</span>
+        </div>
+        <div class="menu-container">
+            <i class="far fa-user-circle img"></i>
+            <span>Signin</span>
+        </div>
+     </nav>
+</body>
+</html>
